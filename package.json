@@ -1,0 +1,17 @@
+{
+  "name": "lobster-leads",
+  "version": "1.0.0",
+  "description": "🦞 Generate sample leads for any niche - claw your way to sales success!",
+  "main": "index.js",
+  "bin": {
+    "lobster-leads": "./index.js"
+  },
+  "keywords": [
+    "leads",
+    "sales",
+    "cli",
+    "lobster"
+  ],
+  "author": "",
+  "license": "MIT"
+}
